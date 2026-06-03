@@ -4,7 +4,7 @@
   "description": "PostCSS plugin for exposing JavaScript functions",
   "main": "dest/index.js",
   "scripts": {
-    "prepublish": "npm run build",
+    "prepublish": "pnpm run build",
     "build": "babel src -d dest",
     "pretest": "eslint --ext .mjs src",
     "test": "ava src/__tests__/index.mjs"

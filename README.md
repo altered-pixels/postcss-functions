@@ -7,7 +7,7 @@
 ## Installation
 
 ```js
-npm install --save-dev postcss postcss-functions
+pnpm install --save-dev postcss postcss-functions
 ```
 
 ## Usage
